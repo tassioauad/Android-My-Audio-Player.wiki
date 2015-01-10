@@ -5,22 +5,22 @@
 On layout XML:
 
 <pre>
-`<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"`
-    `xmlns:tools="http://schemas.android.com/tools" android:layout_width="match_parent"`
-    `android:layout_height="match_parent" android:paddingLeft="@dimen/activity_horizontal_margin"`
-    `android:paddingRight="@dimen/activity_horizontal_margin"`
-    `android:paddingTop="@dimen/activity_vertical_margin"`
-    `android:paddingBottom="@dimen/activity_vertical_margin" tools:context=".MainActivity">`
+`<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools" android:layout_width="match_parent"
+    android:layout_height="match_parent" android:paddingLeft="@dimen/activity_horizontal_margin"
+    android:paddingRight="@dimen/activity_horizontal_margin"
+    android:paddingTop="@dimen/activity_vertical_margin"
+    android:paddingBottom="@dimen/activity_vertical_margin" tools:context=".MainActivity">
 
 
-    `<com.tassioauad.library.view.PlayerViewComponent`
-        `android:id="@+id/player"`
-        `android:layout_height="wrap_content"`
-        `android:layout_width="match_parent"`
-        `android:layout_alignParentBottom="true"`
-        `/>`
+    <com.tassioauad.library.view.PlayerViewComponent
+        android:id="@+id/player"
+        android:layout_height="wrap_content"
+        android:layout_width="match_parent"
+        android:layout_alignParentBottom="true"
+        />
 
-`</RelativeLayout>`
+</RelativeLayout>`
 </pre>
 
 Inside the Activity:
