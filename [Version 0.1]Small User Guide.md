@@ -1,6 +1,5 @@
 #Android My Audio Player
 
-![](http://s23.postimg.org/7eyhejbq3/player.png)
 
 ##Step by step
 
@@ -73,6 +72,9 @@ And finally, call the show() method of the AudioPlayerComponent:
 player .show();
 </pre>
 
+If everthing is ok, we gonna see something like that on your App:
+
+![](http://s23.postimg.org/7eyhejbq3/player.png)
 ##Full Code
 
 Full xml layout code: (activity_main.xml)
