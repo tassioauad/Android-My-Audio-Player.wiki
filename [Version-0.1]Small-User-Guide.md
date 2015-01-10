@@ -97,7 +97,7 @@ Full xml layout code: (activity_main.xml)
 The full Activity code:
 
 <pre>
-public class MainActivity extends ActionBarActivity {
+public class MainActivity extends Activity {
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
