@@ -1,5 +1,7 @@
 #Android My Audio Player
 
+![](http://s23.postimg.org/7eyhejbq3/player.png)
+
 ##Step by step
 
 On layout XML:
