@@ -29,7 +29,7 @@ Inside the Activity:
 PlayerViewComponent player = (PlayerViewComponent) findViewById(R.id.player);
 </pre>
 
-After that, we can send to the component the audio information using the com.tassioauad.myaudioplayer.AudioEntity. We will instantiate a AudioEntity and set it into our PlayerViewComponent.
+After that, we can send to the component the audio information using the com.tassioauad.library.AudioEntity. We will instantiate a AudioEntity and set it into our PlayerViewComponent.
 
 Instanciation:
 <pre>
