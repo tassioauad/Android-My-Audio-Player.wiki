@@ -10,7 +10,7 @@ On layout XML:
     android:layout_height="match_parent" android:paddingLeft="@dimen/activity_horizontal_margin"
     android:paddingRight="@dimen/activity_horizontal_margin"
     android:paddingTop="@dimen/activity_vertical_margin"
-    android:paddingBottom="@dimen/activity_vertical_margin" tools:context=".MainActivity"&lt;
+    android:paddingBottom="@dimen/activity_vertical_margin" tools:context=".MainActivity"&gt;
 
 
     &lt;com.tassioauad.library.view.PlayerViewComponent
