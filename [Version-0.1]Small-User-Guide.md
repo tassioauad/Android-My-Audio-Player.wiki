@@ -18,9 +18,9 @@ On layout XML:
         android:layout_height="wrap_content"
         android:layout_width="match_parent"
         android:layout_alignParentBottom="true"
-        /&lt;
+        /&gt;
 
-&lt;/RelativeLayout&lt;
+&lt;/RelativeLayout&gt;
 </pre>
 
 Inside the Activity:
@@ -76,22 +76,22 @@ player .show();
 Full xml layout code: (activity_main.xml)
 
 <pre>
-<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+&lt;RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools" android:layout_width="match_parent"
     android:layout_height="match_parent" android:paddingLeft="@dimen/activity_horizontal_margin"
     android:paddingRight="@dimen/activity_horizontal_margin"
     android:paddingTop="@dimen/activity_vertical_margin"
-    android:paddingBottom="@dimen/activity_vertical_margin" tools:context=".MainActivity">
+    android:paddingBottom="@dimen/activity_vertical_margin" tools:context=".MainActivity"&gt;
 
 
-    <com.tassioauad.library.view.PlayerViewComponent
+    &lt;com.tassioauad.library.view.PlayerViewComponent
         android:id="@+id/player"
         android:layout_height="wrap_content"
         android:layout_width="match_parent"
         android:layout_alignParentBottom="true"
-        />
+        /&gt;
 
-</RelativeLayout>
+&lt;/RelativeLayout&gt;
 </pre>
 
 The full Activity code:
